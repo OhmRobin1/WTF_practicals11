@@ -1,0 +1,78 @@
+body{
+    background-color:  beige;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+h1{
+    margin: 20px;
+    padding: 20px;
+}
+header{
+    margin-bottom: 20px;
+    background: linear-gradient(to right,rgb(67, 182, 67),rgb(192, 103, 103));    
+    color: white;
+    text-align: center;
+    
+}   
+nav{
+    background-color: rgb(254, 238, 158);
+    text-align: center;
+    padding: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+    font-weight: bold;
+}
+section{
+    background-color: rgb(190, 241, 190);
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 10px;
+}
+aside{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: green;
+    background-color: #f8f81096;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 10px dotted rgb(126, 102, 51);
+}
+table{
+    background-color: rgb(254, 238, 158);
+    width: 80%;
+    border-collapse:collapse;
+}
+table, th, td{
+    border: 1px solid black;
+}
+th, td{
+    padding: 5px;
+    text-align: center;
+}
+input[type="submit"] {
+    width: 100px;
+    background-color: rgb(3, 90, 51);
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #315c33eb, #a2dda4);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+A{
+    Color: rgb(255, 255, 255);
+}
